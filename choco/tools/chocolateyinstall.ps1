@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop';
-$version = '2026.12';
+$version = '2026.12.04';
 $toolsDir = Get-ToolsLocation
 $url = "https://github.com/rstudio/tinytex-releases/releases/download/v$($version)/TinyTeX-1-windows-v$($version).exe"
 $packageArgs = @{
@@ -7,7 +7,7 @@ $packageArgs = @{
   fileType      = 'exe'
   silentArgs    = "-o`"$toolsDir`" -y"
   url           = $url
-  checksum      = '7f9db753082a706c1943c2b28a9405f8'
+  checksum      = 'a26b5d49b20367cd6fa743ae163d4d92'
   checksumType  = 'md5'
 }
 
